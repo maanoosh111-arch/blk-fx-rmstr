@@ -1,0 +1,6 @@
+{
+  "name": "Black Fox",
+  "description": "Black Fox — handcrafted hot coffee, cold blends, and freshly baked pastries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
